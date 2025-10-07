@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data-usage-altert</title>
+</head>
+<body>
+    <script>
+        let data = prompt("Enter your data usage in GB:");
+        if (data < 5) {
+            console.log("low usage.");
+        } else if (data >= 5 && data < 15) {
+            console.log("noral usage.");
+        } 
+        else if (data >= 15) {
+            console.log("heavy usage, consider a bigger  plan.");
+        }
+        else {
+            console.log("you are heavy data usage upgrade your plan");
+        }
+    </script>
+    
+</body>
+</html>

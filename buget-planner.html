@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>buget-planner</title>
+</head>
+<body>
+    <script>
+        let income = prompt("Enter your monthly income:");
+        let expenses = prompt("Enter your monthly expenses:");
+        let savings = income - expenses;
+
+
+        if (savings < 10000) {
+            console.log("spend wisely");
+        } else if (savings >10000 && savings <= 30000) {
+            console.log("You are overspending. Consider cutting down your expenses.");
+        } 
+        else if (savings > 30000) {
+            console.log("You should start SIP. Keep it up!");
+        }
+        else {
+            console.log("Your income and expenses are balanced.");
+        }
+    </script>
+    
+</body>
+</html>
